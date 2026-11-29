@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Try it on — ROOF</title>
+<meta name="description" content="Upload a photo of yourself and see a full ROOF look on you. The photo never leaves your phone.">
+<meta name="theme-color" content="#4b1218">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/icon-180.png">
+<meta property="og:title" content="Try it on — ROOF">
+<meta property="og:description" content="Upload a photo of yourself and see a full ROOF look on you. The photo never leaves your phone.">
+<meta property="og:image" content="media/og.jpg">
+<meta property="og:type" content="website">
+<script src="js/boot.js"></script>
+<link rel="preload" href="fonts/bodoni-moda-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/roof.css">
+</head>
+<body data-page="tryon">
+<main id="main">
+<div class="wrap page-head"><span class="label" style="color:var(--brass)" data-i18n="tryon.k"></span><h1 class="d-xl" data-split data-i18n="tryon.t"></h1><p class="lead" data-reveal data-i18n="tryon.p" style="margin-top:18px"></p></div>
+<div class="wrap tryon">
+  <div class="try-stage" id="tryStage">
+    <canvas id="tryCanvas" aria-label="Try-on preview"></canvas>
+    <label class="drop" id="drop">
+      <input type="file" id="photo" accept="image/*" class="sr">
+      <span class="drop-ico" aria-hidden="true"></span>
+      <b data-i18n="tryon.drop"></b><small data-i18n="tryon.dropp"></small>
+    </label>
+    <p class="try-cue" id="cue" hidden></p>
+  </div>
+  <div class="try-panel" id="tryPanel"></div>
+</div>
+</main>
+<script type="module" src="js/pages/tryon.js"></script>
+</body>
+</html>

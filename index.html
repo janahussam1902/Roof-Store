@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ROOF — Cairo, after dark</title>
+<meta name="description" content="ROOF is womenswear cut in Cairo: cropped leather, brushed suede, wool and wide-leg denim. Small runs, made to be worn.">
+<meta name="theme-color" content="#4b1218">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/icon-180.png">
+<meta property="og:title" content="ROOF — Cairo, after dark">
+<meta property="og:description" content="ROOF is womenswear cut in Cairo: cropped leather, brushed suede, wool and wide-leg denim. Small runs, made to be worn.">
+<meta property="og:image" content="media/og.jpg">
+<meta property="og:type" content="website">
+<script src="js/boot.js"></script>
+<link rel="preload" href="fonts/bodoni-moda-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/roof.css">
+</head>
+<body data-page="home">
+<main id="main">
+<section class="hero" id="hero">
+  <img class="poster" src="media/shots/hero.webp" srcset="media/shots/hero-sm.webp 720w, media/shots/hero.webp 1400w, media/shots/hero.jpg 2400w" sizes="100vw" alt="" fetchpriority="high">
+  <video id="heroVideo" muted loop playsinline preload="auto" poster="media/shots/hero.webp"><source src="media/video/hero.mp4" type="video/mp4"></video>
+  <div class="grain"></div><div class="noise"></div>
+  <div class="center"><div><div class="mark" id="heroMark"></div><div class="tag"><span class="label" data-i18n="home.tag"></span></div></div></div>
+  <div class="bottom"><div class="wrap"><span class="scroll-cue"><i></i><span data-i18n="home.scroll"></span></span><a class="btn light" data-magnetic href="shop.html" data-i18n="home.shop" data-cta="hero-shop" data-exp="hero-cta"></a></div></div>
+</section>
+
+<section class="section band-ox" id="story">
+  <div class="wrap">
+    <span class="label" style="color:var(--brass)" data-i18n="story.k"></span>
+    <div class="story" style="margin-top:34px">
+      <p class="words" id="storyWords" data-i18n="story.words"></p>
+      <div class="frames">
+        <div class="f f1" data-reveal="clip"><div class="shot" data-alt="Chalking a leather pattern" style="height:100%"><img src="media/shots/story-1.webp" srcset="media/shots/story-1-sm.webp 720w, media/shots/story-1.webp 1400w" sizes="(max-width: 900px) 100vw, 50vw" alt="" loading="lazy"></div></div>
+        <div class="f f2" data-reveal="clip" style="--d:.2s"><div class="shot" data-alt="Pinning wool on the form" style="height:100%"><img src="media/shots/story-2.webp" srcset="media/shots/story-2-sm.webp 720w, media/shots/story-2.webp 1400w" sizes="(max-width: 900px) 100vw, 50vw" alt="" loading="lazy"></div></div>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pillar" data-reveal><span class="n">I</span><h3 data-i18n="story.p1.t"></h3><p data-i18n="story.p1.p"></p></div>
+      <div class="pillar" data-reveal style="--d:.1s"><span class="n">II</span><h3 data-i18n="story.p2.t"></h3><p data-i18n="story.p2.p"></p></div>
+      <div class="pillar" data-reveal style="--d:.2s"><span class="n">III</span><h3 data-i18n="story.p3.t"></h3><p data-i18n="story.p3.p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section index-sec" id="categories">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="label" data-i18n="cat.k"></span><h2 class="d-lg" data-split data-i18n-html="cat.t"></h2></div><a class="ulink" href="shop.html" data-i18n="nav.all"></a></div>
+    <ol class="mindex" id="mindex"></ol>
+  </div>
+  <div class="mfloat" id="mfloat" aria-hidden="true"></div>
+</section>
+
+<section class="hs" id="drop">
+  <div class="sticky">
+    <div class="head-row"><div><span class="label" style="color:var(--brass);display:block;margin-bottom:14px" data-i18n="drop.k"></span><h2 class="d-lg" data-split data-i18n-html="drop.title"></h2></div><a class="ulink" href="shop.html" data-i18n="drop.all"></a></div>
+    <div class="track" id="dropTrack"></div>
+    <div class="progress"><i></i></div>
+  </div>
+</section>
+
+<section class="expand" id="campaign">
+  <div class="expand-pin">
+    <div class="expand-frame" id="expandFrame">
+      <img src="media/shots/campaign-sm.webp" srcset="media/shots/campaign-sm.webp 720w, media/shots/campaign.webp 1400w" sizes="100vw" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+      <video class="film" muted loop playsinline preload="none" poster="media/shots/campaign.webp" aria-label="The Garden City leather jacket in a downtown café"><source src="media/video/campaign.mp4" type="video/mp4"></video>
+    </div>
+    <div class="expand-txt"><div class="wrap"><span class="label" data-i18n="camp.k"></span><h2 class="d-xl" data-i18n-html="camp.t"></h2><p class="lead" data-i18n="camp.p"></p><a class="btn light" data-magnetic href="shop.html?c=outerwear" data-i18n="camp.cta" data-cta="campaign" data-exp="campaign-cta"></a></div></div>
+  </div>
+</section>
+
+<section class="section leather band-night" id="leather">
+  <div class="wrap leather-in">
+    <div class="leather-txt"><span class="label" data-i18n="edit.k"></span><h2 class="d-lg" data-split data-i18n-html="edit.t"></h2><p class="lead" data-reveal data-i18n="edit.p"></p><div class="swatches-row" id="leatherSw" data-reveal></div><div data-reveal><a class="btn light" data-magnetic href="shop.html?m=leather" data-i18n="edit.cta" data-cta="leather"></a></div></div>
+    <div class="collage" id="collage"></div>
+  </div>
+</section>
+
+<section class="section atelier band-ox" id="atelier">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="label" data-i18n="at.k"></span><h2 class="d-lg" data-split data-i18n-html="at.t"></h2></div><p class="lead" data-reveal data-i18n="at.p"></p></div>
+    <div class="reel" data-reveal>
+      <div class="reel-screen">
+        <img id="reelPoster" src="media/shots/atelier-hide.webp" alt="" loading="lazy">
+        <video id="reelVideo" muted playsinline preload="none" aria-label="ROOF atelier film"></video>
+        <div class="reel-cap"><span class="reel-n" id="reelN"></span><b id="reelTitle"></b><span id="reelText"></span></div>
+        <div class="reel-bar"><i id="reelProg"></i></div>
+      </div>
+      <ol class="reel-ch" id="reelCh"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="section lab-home" id="lab">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="label" data-i18n="lab.k"></span><h2 class="d-lg" data-split data-i18n-html="lab.t"></h2></div><p class="lead" data-reveal data-i18n="lab.p"></p></div>
+    <div class="filters" id="labTabs" role="tablist"></div>
+    <div class="lab-grid">
+      <div class="swatch-wrap" data-reveal><canvas id="labCanvas"></canvas><span class="chip-live" data-i18n="lab.live"></span><p class="hint" id="labHint"></p><button class="btn sm ghost" id="labReset" hidden data-i18n="lab.reset"></button></div>
+      <div class="lab-info" id="labInfo"></div>
+      <figure class="macro" data-reveal="clip" id="labMacro"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="night band-night" id="night">
+  <div class="night-media"><img src="media/shots/hero.webp" srcset="media/shots/hero-sm.webp 720w, media/shots/hero.webp 1400w, media/shots/hero.jpg 2400w" sizes="100vw" alt="" loading="lazy"></div>
+  <div class="wrap night-in">
+    <div class="night-ctl">
+      <span class="label" data-i18n="night.k"></span>
+      <h2 class="d-lg" data-split data-i18n-html="night.t"></h2>
+      <p class="lead" data-reveal data-i18n="night.p"></p>
+      <div class="temp" data-reveal><output id="tOut"></output><div class="range"><div class="lab"><span data-i18n="night.temp"></span></div><input type="range" id="tIn" min="8" max="28" value="15"></div></div>
+      <div class="seg dark" id="where" data-reveal><button data-where="roof" data-i18n="night.w.roof"></button><button data-where="dinner" data-i18n="night.w.dinner"></button><button data-where="walk" data-i18n="night.w.walk"></button></div>
+      <label class="toggle" data-reveal><input type="checkbox" id="wind" checked><span data-i18n="night.wind"></span></label>
+    </div>
+    <div class="night-out" id="nightOut" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="section looks-sec" id="looks">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="label" data-i18n="looks.k"></span><h2 class="d-lg" data-split data-i18n="looks.t"></h2></div><a class="ulink" href="look.html" data-i18n="looks.all"></a></div>
+    <div class="stack" id="lookStack"></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap"><div class="services" id="services"></div></div>
+</section>
+</main>
+<script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

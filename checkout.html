@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Checkout — ROOF</title>
+<meta name="description" content="Delivery to every governorate. Pay with card, InstaPay, Vodafone Cash, Fawry, valU or cash on delivery.">
+<meta name="theme-color" content="#4b1218">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/icon-180.png">
+<meta property="og:title" content="Checkout — ROOF">
+<meta property="og:description" content="Delivery to every governorate. Pay with card, InstaPay, Vodafone Cash, Fawry, valU or cash on delivery.">
+<meta property="og:image" content="media/og.jpg">
+<meta property="og:type" content="website">
+<script src="js/boot.js"></script>
+<link rel="preload" href="fonts/bodoni-moda-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/roof.css">
+</head>
+<body data-page="checkout">
+<main id="main">
+<div class="wrap checkout">
+  <form id="coForm" novalidate data-track="checkout">
+    <h1 class="h-md" data-i18n="co.t" style="margin-bottom:18px"></h1>
+    <div class="steps" id="steps"></div>
+    <div class="block" id="bagBlock"><h2><i>1</i><span data-i18n="co.s1"></span></h2><div id="bagLines"></div></div>
+    <div class="block" id="delivery"><h2><i>2</i><span data-i18n="co.s2"></span></h2>
+      <div class="form-grid">
+        <label class="f full"><span data-i18n="co.name"></span><input class="input" name="name" autocomplete="name" required><span class="err"></span></label>
+        <label class="f"><span data-i18n="co.phone"></span><input class="input" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010 1234 5678" required><span class="err"></span></label>
+        <label class="f"><span data-i18n="co.email"></span><input class="input" name="email" type="email" autocomplete="email" required><span class="err"></span></label>
+        <label class="f"><span data-i18n="co.gov"></span><select class="input" name="gov" id="gov"></select><span class="err"></span></label>
+        <label class="f"><span data-i18n="co.area"></span><input class="input" name="area" autocomplete="address-level2" required><span class="err"></span></label>
+        <label class="f full"><span data-i18n="co.street"></span><input class="input" name="street" autocomplete="street-address" required><span class="err"></span></label>
+        <label class="f full"><span data-i18n="co.notes"></span><input class="input" name="notes"><span class="err"></span></label>
+        <label class="check full"><input type="checkbox" name="remind"><span data-i18n="co.remind"></span></label>
+        <label class="check full"><input type="checkbox" name="marketing"><span data-i18n="co.marketing"></span></label>
+        <input type="text" name="company" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      </div>
+    </div>
+    <div class="block"><h2><i>3</i><span data-i18n="co.s3"></span></h2><div class="methods" id="methods"></div></div>
+  </form>
+  <aside class="summary"><div class="block"><h2 data-i18n="co.summary"></h2><div id="sumBox"></div>
+    <form class="coupon" id="couponForm" novalidate><label class="sr" for="couponIn" data-i18n="co.coupon"></label><input class="input" id="couponIn" autocomplete="off" data-i18n-ph="co.coupon" maxlength="24"><button class="btn sm ghost" data-i18n="co.apply"></button><p class="err" id="couponMsg" aria-live="polite"></p></form>
+    <button class="btn accent wide" id="placeBtn" style="margin-top:16px" form="coForm"></button>
+    <p class="demo-note"><span>ⓘ</span><span data-i18n="co.demo"></span></p></div></aside>
+</div>
+</main>
+<script type="module" src="js/pages/checkout.js"></script>
+</body>
+</html>
